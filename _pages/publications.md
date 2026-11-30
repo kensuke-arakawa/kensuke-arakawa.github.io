@@ -15,9 +15,9 @@ Accepted papers
 <!--
 Don't forget to update DB and Researchmap!
 -->
-1. **Relative operads model $\infty$-operads**. (Joint with Victor Carmona and Francesca Pratali.) 
+1. **Relative operads model $\infty$-operads**. (Joint with Victor Carmona and Francesca Pratali.)  
 *Trans. Amer. Math. Soc.* (To appear)
-[arxiv: 2512.16374](https://arxiv.org/abs/2512.16374)
+[arxiv](https://arxiv.org/abs/2512.16374)
 1. **Derived mapping spaces of $\infty$-categories**. (Joint with Daniel Carranza and Chris Kapulkin.)  
 *Algebr. Geom. Topol.* (To appear)
 [arxiv](https://arxiv.org/abs/2509.10288)
