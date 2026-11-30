@@ -15,6 +15,9 @@ Accepted papers
 <!--
 Don't forget to update DB and Researchmap!
 -->
+1. **Relative operads model $\infty$-operads**. (Joint with Victor Carmona and Francesca Pratali.) 
+*Trans. Amer. Math. Soc.* (To appear)
+[arxiv: 2512.16374](https://arxiv.org/abs/2512.16374)
 1. **Derived mapping spaces of $\infty$-categories**. (Joint with Daniel Carranza and Chris Kapulkin.)  
 *Algebr. Geom. Topol.* (To appear)
 [arxiv](https://arxiv.org/abs/2509.10288)
@@ -47,8 +50,6 @@ Preprints
 [arxiv: 2603.23019](https://arxiv.org/abs/2603.23019)
 1. **On the equivalence of two approaches to multiplicative homotopy theories**.  
 [arxiv: 2603.23018](https://arxiv.org/abs/2603.23018)
-1. **Relative operads model $\infty$-operads**. (Joint with Victor Carmona and Francesca Pratali.)  
-[arxiv: 2512.16374](https://arxiv.org/abs/2512.16374)
 1. **The Grothendieck construction for $\infty$-categories fibered over categorical patterns**.  
 [arxiv: 2404.01025](https://arxiv.org/abs/2404.01025)
 1. **Classification diagrams of marked simplicial sets**.  
